@@ -2,15 +2,15 @@
 
 ## Versions
 
-| Line | Status | Supported until |
+| Line | Full support until | Security fixes until |
 | --- | --- | --- |
-| **2.x** | Active development. All fixes land here first. | — |
-| **1.8.x** | Maintenance only — critical security and critical bug fixes. | **31 December 2026** |
-| 1.7 and older | Unsupported. | — |
+| **2.x** | 9 October 2029 | **9 October 2030** |
+| **1.8.x** | 31 May 2026 | **31 December 2026** |
+| 1.7 and older | Unsupported | Unsupported |
 
-After 31 December 2026 the 1.x line reaches end of life and will receive no further releases, including security fixes.
+Only the latest minor version of a supported line receives fixes, so keep your forum on the newest release. See [Supported Versions](https://flarum.org/supported-versions) for the current releases and the PHP versions they need.
 
-Nothing other than critical fixes is backported to 1.8.x, and there are no further feature releases planned for that line. If you are running 1.x, you can upgrade to 2.x today — see the [upgrade guide](https://docs.flarum.org/2.x/update).
+Since 1 June 2026, 1.8.x receives security fixes only. It reaches end of life after 31 December 2026 and gets no further releases from then on, including security fixes. If you are running 1.x, upgrade to 2.x: see the [upgrade guide](https://docs.flarum.org/2.x/update).
 
 ## How to disclose
 
